@@ -1,4 +1,4 @@
-# lyricalmagicalの記事一覧
+# elchikaからの移行記事
 
 | 記事 | サムネイル |
 |---|---|
